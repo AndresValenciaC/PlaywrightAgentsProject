@@ -5,6 +5,7 @@ import { test, expect } from "@playwright/test";
 
 test.describe("Error Handling and Edge Cases", () => {
   test("Login with Error User Account", async ({ page }) => {
+    // This test requires manual login with error_user account
     // Navigate and login with error_user
     await page.goto("https://www.saucedemo.com/");
     await page.locator('[data-test="username"]').fill("error_user");

@@ -4,16 +4,9 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Add to Cart Functionality", () => {
-  test.beforeEach(async ({ page }) => {
-    // Login before each test
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
-    await expect(page).toHaveURL(/inventory\.html/);
-  });
-
   test("Add Single Item to Cart", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Click 'Add to cart' button for Sauce Labs Backpack
     const addBackpackBtn = page.locator(
       '[data-test="add-to-cart-sauce-labs-backpack"]'
@@ -39,6 +32,8 @@ test.describe("Add to Cart Functionality", () => {
   });
 
   test("Add Multiple Different Items to Cart", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add Backpack
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
 
@@ -71,6 +66,8 @@ test.describe("Add to Cart Functionality", () => {
   });
 
   test("Add All Available Items to Cart", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add all 6 products one by one
     const items = [
       "sauce-labs-backpack",
@@ -107,6 +104,8 @@ test.describe("Add to Cart Functionality", () => {
   });
 
   test("Add Item from Product Details Page", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Click on product to view details
     const productLink = page.locator('[data-test="item-4-img-link"]');
     await productLink.click();
@@ -135,6 +134,8 @@ test.describe("Add to Cart Functionality", () => {
   });
 
   test("Verify Add to Cart Button State Changes", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Observe initial state of 'Add to cart' buttons
     const backpackAddBtn = page.locator(
       '[data-test="add-to-cart-sauce-labs-backpack"]'

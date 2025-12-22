@@ -4,16 +4,14 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Logout Functionality", () => {
-  test.beforeEach(async ({ page }) => {
-    // Login before each test
+  test("Logout from Inventory Page", async ({ page }) => {
+    // Navigate to login page and login
     await page.goto("https://www.saucedemo.com/");
     await page.locator('[data-test="username"]').fill("standard_user");
     await page.locator('[data-test="password"]').fill("secret_sauce");
     await page.locator('[data-test="login-button"]').click();
     await expect(page).toHaveURL(/inventory\.html/);
-  });
 
-  test("Logout from Inventory Page", async ({ page }) => {
     // Click menu button
     const menuBtn = page.locator('[id="react-burger-menu-btn"]');
     await menuBtn.click();
@@ -35,6 +33,13 @@ test.describe("Logout Functionality", () => {
   });
 
   test("Logout from Cart Page", async ({ page }) => {
+    // Navigate to login page and login
+    await page.goto("https://www.saucedemo.com/");
+    await page.locator('[data-test="username"]').fill("standard_user");
+    await page.locator('[data-test="password"]').fill("secret_sauce");
+    await page.locator('[data-test="login-button"]').click();
+    await expect(page).toHaveURL(/inventory\.html/);
+
     // Add items to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
 
@@ -73,6 +78,13 @@ test.describe("Logout Functionality", () => {
   });
 
   test("Logout from Checkout Page", async ({ page }) => {
+    // Navigate to login page and login
+    await page.goto("https://www.saucedemo.com/");
+    await page.locator('[data-test="username"]').fill("standard_user");
+    await page.locator('[data-test="password"]').fill("secret_sauce");
+    await page.locator('[data-test="login-button"]').click();
+    await expect(page).toHaveURL(/inventory\.html/);
+
     // Add items and proceed to checkout
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     const cartLink = page.locator('[data-test="shopping-cart-link"]');
@@ -97,6 +109,13 @@ test.describe("Logout Functionality", () => {
   });
 
   test("Logout and Login Again", async ({ page }) => {
+    // Navigate to login page and login
+    await page.goto("https://www.saucedemo.com/");
+    await page.locator('[data-test="username"]').fill("standard_user");
+    await page.locator('[data-test="password"]').fill("secret_sauce");
+    await page.locator('[data-test="login-button"]').click();
+    await expect(page).toHaveURL(/inventory\.html/);
+
     // Add items to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
 
@@ -134,6 +153,13 @@ test.describe("Logout Functionality", () => {
   });
 
   test("Logout with Different User", async ({ page }) => {
+    // Navigate to login page and login with first user
+    await page.goto("https://www.saucedemo.com/");
+    await page.locator('[data-test="username"]').fill("standard_user");
+    await page.locator('[data-test="password"]').fill("secret_sauce");
+    await page.locator('[data-test="login-button"]').click();
+    await expect(page).toHaveURL(/inventory\.html/);
+
     // Logout current user
     const menuBtn = page.locator('[id="react-burger-menu-btn"]');
     await menuBtn.click();
@@ -165,6 +191,13 @@ test.describe("Logout Functionality", () => {
   });
 
   test("Menu - Reset App State", async ({ page }) => {
+    // Navigate to login page and login
+    await page.goto("https://www.saucedemo.com/");
+    await page.locator('[data-test="username"]').fill("standard_user");
+    await page.locator('[data-test="password"]').fill("secret_sauce");
+    await page.locator('[data-test="login-button"]').click();
+    await expect(page).toHaveURL(/inventory\.html/);
+
     // Add multiple items to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     await page
@@ -196,6 +229,13 @@ test.describe("Logout Functionality", () => {
   });
 
   test("Menu - All Items Navigation", async ({ page }) => {
+    // Navigate to login page and login
+    await page.goto("https://www.saucedemo.com/");
+    await page.locator('[data-test="username"]').fill("standard_user");
+    await page.locator('[data-test="password"]').fill("secret_sauce");
+    await page.locator('[data-test="login-button"]').click();
+    await expect(page).toHaveURL(/inventory\.html/);
+
     // Navigate to product details
     const productLink = page.locator('[data-test="item-4-img-link"]');
     await productLink.click();
@@ -217,6 +257,13 @@ test.describe("Logout Functionality", () => {
   });
 
   test("Menu - About Link", async ({ page }) => {
+    // Navigate to login page and login
+    await page.goto("https://www.saucedemo.com/");
+    await page.locator('[data-test="username"]').fill("standard_user");
+    await page.locator('[data-test="password"]').fill("secret_sauce");
+    await page.locator('[data-test="login-button"]').click();
+    await expect(page).toHaveURL(/inventory\.html/);
+
     // Open menu
     const menuBtn = page.locator('[id="react-burger-menu-btn"]');
     await menuBtn.click();

@@ -1,0 +1,570 @@
+<testsuites id="" name="" tests="128" failures="5" skipped="0" errors="0" time="111.38666099999999">
+<testsuite name="auth.setup.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="setup" tests="4" failures="0" skipped="0" time="19.714" errors="0">
+<testcase name="authenticate as standard_user" classname="auth.setup.ts" time="3.639">
+<system-out>
+<![CDATA[✅ Authentication saved in : D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\playwright\.auth\standard_user.json
+]]>
+</system-out>
+</testcase>
+<testcase name="authenticate as locked_out_user" classname="auth.setup.ts" time="3.166">
+</testcase>
+<testcase name="authenticate as problem_user" classname="auth.setup.ts" time="3.557">
+</testcase>
+<testcase name="authenticate as performance_glitch_user" classname="auth.setup.ts" time="9.352">
+</testcase>
+</testsuite>
+<testsuite name="account\logout-and-menu.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="login" tests="8" failures="0" skipped="0" time="32.776" errors="0">
+<testcase name="Logout Functionality › Logout from Inventory Page" classname="account\logout-and-menu.spec.ts" time="3.438">
+</testcase>
+<testcase name="Logout Functionality › Logout from Cart Page" classname="account\logout-and-menu.spec.ts" time="3.853">
+</testcase>
+<testcase name="Logout Functionality › Logout from Checkout Page" classname="account\logout-and-menu.spec.ts" time="3.728">
+</testcase>
+<testcase name="Logout Functionality › Logout and Login Again" classname="account\logout-and-menu.spec.ts" time="3.271">
+</testcase>
+<testcase name="Logout Functionality › Logout with Different User" classname="account\logout-and-menu.spec.ts" time="9.657">
+</testcase>
+<testcase name="Logout Functionality › Menu - Reset App State" classname="account\logout-and-menu.spec.ts" time="3.365">
+</testcase>
+<testcase name="Logout Functionality › Menu - All Items Navigation" classname="account\logout-and-menu.spec.ts" time="3.342">
+</testcase>
+<testcase name="Logout Functionality › Menu - About Link" classname="account\logout-and-menu.spec.ts" time="2.122">
+</testcase>
+</testsuite>
+<testsuite name="error-handling\edge-cases.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="login" tests="7" failures="0" skipped="0" time="22.41" errors="0">
+<testcase name="Error Handling and Edge Cases › Login with Error User Account" classname="error-handling\edge-cases.spec.ts" time="2.251">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Login with Performance Glitch User" classname="error-handling\edge-cases.spec.ts" time="8.026">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Login with Problem User Account" classname="error-handling\edge-cases.spec.ts" time="2.305">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Login with Visual User Account" classname="error-handling\edge-cases.spec.ts" time="2.22">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Empty Cart Checkout Prevention" classname="error-handling\edge-cases.spec.ts" time="2.623">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Checkout with Extreme Values" classname="error-handling\edge-cases.spec.ts" time="2.414">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Session Timeout Handling" classname="error-handling\edge-cases.spec.ts" time="2.571">
+</testcase>
+</testsuite>
+<testsuite name="login\advanced-login-tests.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="login" tests="4" failures="0" skipped="0" time="18.287" errors="0">
+<testcase name="Login Functionality › Login with Different User Types" classname="login\advanced-login-tests.spec.ts" time="11.52">
+</testcase>
+<testcase name="Login Functionality › Case Sensitivity of Login Credentials" classname="login\advanced-login-tests.spec.ts" time="2.555">
+</testcase>
+<testcase name="Login Functionality › SQL Injection Attempt in Login" classname="login\advanced-login-tests.spec.ts" time="2.03">
+</testcase>
+<testcase name="Login Functionality › Login with Whitespace in Credentials" classname="login\advanced-login-tests.spec.ts" time="2.182">
+</testcase>
+</testsuite>
+<testsuite name="login\empty-and-missing-fields.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="login" tests="4" failures="0" skipped="0" time="8.036" errors="0">
+<testcase name="Login Functionality › Login with Locked Out User" classname="login\empty-and-missing-fields.spec.ts" time="2.014">
+</testcase>
+<testcase name="Login Functionality › Login with Empty Credentials" classname="login\empty-and-missing-fields.spec.ts" time="1.971">
+</testcase>
+<testcase name="Login Functionality › Login with Only Username" classname="login\empty-and-missing-fields.spec.ts" time="2.065">
+</testcase>
+<testcase name="Login Functionality › Login with Only Password" classname="login\empty-and-missing-fields.spec.ts" time="1.986">
+</testcase>
+</testsuite>
+<testsuite name="login\invalid-password.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="login" tests="1" failures="0" skipped="0" time="1.96" errors="0">
+<testcase name="Login Functionality › Invalid Login with Wrong Password" classname="login\invalid-password.spec.ts" time="1.96">
+</testcase>
+</testsuite>
+<testsuite name="login\invalid-username.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="login" tests="1" failures="0" skipped="0" time="2.179" errors="0">
+<testcase name="Login Functionality › Invalid Login with Non-existent Username" classname="login\invalid-username.spec.ts" time="2.179">
+</testcase>
+</testsuite>
+<testsuite name="login\valid-login.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="login" tests="1" failures="0" skipped="0" time="2.804" errors="0">
+<testcase name="Login Functionality › Valid Login with Standard User" classname="login\valid-login.spec.ts" time="2.804">
+</testcase>
+</testsuite>
+<testsuite name="account\logout-and-menu.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="8" failures="0" skipped="0" time="36.599" errors="0">
+<testcase name="Logout Functionality › Logout from Inventory Page" classname="account\logout-and-menu.spec.ts" time="3.943">
+</testcase>
+<testcase name="Logout Functionality › Logout from Cart Page" classname="account\logout-and-menu.spec.ts" time="4.304">
+</testcase>
+<testcase name="Logout Functionality › Logout from Checkout Page" classname="account\logout-and-menu.spec.ts" time="4.458">
+</testcase>
+<testcase name="Logout Functionality › Logout and Login Again" classname="account\logout-and-menu.spec.ts" time="3.881">
+</testcase>
+<testcase name="Logout Functionality › Logout with Different User" classname="account\logout-and-menu.spec.ts" time="10.451">
+</testcase>
+<testcase name="Logout Functionality › Menu - Reset App State" classname="account\logout-and-menu.spec.ts" time="3.495">
+</testcase>
+<testcase name="Logout Functionality › Menu - All Items Navigation" classname="account\logout-and-menu.spec.ts" time="3.59">
+</testcase>
+<testcase name="Logout Functionality › Menu - About Link" classname="account\logout-and-menu.spec.ts" time="2.477">
+</testcase>
+</testsuite>
+<testsuite name="authentication\auth-tests.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="9" failures="2" skipped="0" time="22.783" errors="0">
+<testcase name="Authentication &amp; Session Management › should load with authenticated session (standard_user)" classname="authentication\auth-tests.spec.ts" time="2.151">
+</testcase>
+<testcase name="Authentication &amp; Session Management › should maintain authentication across navigation" classname="authentication\auth-tests.spec.ts" time="2.856">
+<failure message="auth-tests.spec.ts:33:7 should maintain authentication across navigation" type="FAILURE">
+<![CDATA[  [chromium] › authentication\auth-tests.spec.ts:33:7 › Authentication & Session Management › should maintain authentication across navigation 
+
+    Error: expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+      50 |     const cartItems = page.locator("[data-test=cart-item]");
+      51 |     const cartItemCount = await cartItems.count();
+    > 52 |     expect(cartItemCount).toBeGreaterThan(0);
+         |                           ^
+      53 |   });
+      54 |
+      55 |   /**
+        at D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\tests\authentication\auth-tests.spec.ts:52:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\authentication-auth-tests--778c2-ntication-across-navigation-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\authentication-auth-tests--778c2-ntication-across-navigation-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\authentication-auth-tests--778c2-ntication-across-navigation-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-auth-tests--778c2-ntication-across-navigation-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\authentication-auth-tests--778c2-ntication-across-navigation-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\authentication-auth-tests--778c2-ntication-across-navigation-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication &amp; Session Management › should have session cookies from authenticated state" classname="authentication\auth-tests.spec.ts" time="2.057">
+</testcase>
+<testcase name="Authentication &amp; Session Management › should allow authenticated actions (add to cart)" classname="authentication\auth-tests.spec.ts" time="2.2">
+</testcase>
+<testcase name="Authentication &amp; Session Management › should support multiple authenticated actions" classname="authentication\auth-tests.spec.ts" time="2.941">
+<failure message="auth-tests.spec.ts:91:7 should support multiple authenticated actions" type="FAILURE">
+<![CDATA[  [chromium] › authentication\auth-tests.spec.ts:91:7 › Authentication & Session Management › should support multiple authenticated actions 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 3
+    Received: 0
+
+      108 |     const cartItemCount = await cartItems.count();
+      109 |
+    > 110 |     expect(cartItemCount).toBe(3);
+          |                           ^
+      111 |   });
+      112 |
+      113 |   /**
+        at D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\tests\authentication\auth-tests.spec.ts:110:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\authentication-auth-tests--c2181-tiple-authenticated-actions-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\authentication-auth-tests--c2181-tiple-authenticated-actions-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\authentication-auth-tests--c2181-tiple-authenticated-actions-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-auth-tests--c2181-tiple-authenticated-actions-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\authentication-auth-tests--c2181-tiple-authenticated-actions-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\authentication-auth-tests--c2181-tiple-authenticated-actions-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication &amp; Session Management › should be able to logout (clear session)" classname="authentication\auth-tests.spec.ts" time="3.38">
+</testcase>
+<testcase name="Authentication &amp; Session Management › should maintain session after page refresh" classname="authentication\auth-tests.spec.ts" time="2.413">
+</testcase>
+<testcase name="Authentication &amp; Session Management › should allow authenticated user to navigate to checkout" classname="authentication\auth-tests.spec.ts" time="2.729">
+</testcase>
+<testcase name="should have created authenticated storage state files" classname="authentication\auth-tests.spec.ts" time="2.056">
+</testcase>
+</testsuite>
+<testsuite name="authentication\session-reusability.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="6" failures="0" skipped="0" time="15.049" errors="0">
+<testcase name="Session Reusability › Test 1: Browse products without manual login" classname="authentication\session-reusability.spec.ts" time="2.153">
+<system-out>
+<![CDATA[Found 6 products
+]]>
+</system-out>
+</testcase>
+<testcase name="Session Reusability › Test 2: Sort products with authenticated session" classname="authentication\session-reusability.spec.ts" time="2.278">
+<system-out>
+<![CDATA[Products sorted successfully. Count: 6
+]]>
+</system-out>
+</testcase>
+<testcase name="Session Reusability › Test 3: Filter products and add items" classname="authentication\session-reusability.spec.ts" time="2.558">
+<system-out>
+<![CDATA[Successfully added 3 items to cart
+]]>
+</system-out>
+</testcase>
+<testcase name="Session Reusability › Test 4: Verify cart persists with authenticated session" classname="authentication\session-reusability.spec.ts" time="2.467">
+</testcase>
+<testcase name="Session Reusability › Test 5: Access multiple protected pages" classname="authentication\session-reusability.spec.ts" time="2.914">
+<system-out>
+<![CDATA[Successfully accessed multiple protected pages
+]]>
+</system-out>
+</testcase>
+<testcase name="Performance Benefits › should demonstrate faster test execution with auth state" classname="authentication\session-reusability.spec.ts" time="2.679">
+<system-out>
+<![CDATA[✓ Test completed in 1638ms
+✓ This is much faster than logging in each time!
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="cart\add-to-cart.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="5" failures="0" skipped="0" time="12.402" errors="0">
+<testcase name="Add to Cart Functionality › Add Single Item to Cart" classname="cart\add-to-cart.spec.ts" time="2.386">
+</testcase>
+<testcase name="Add to Cart Functionality › Add Multiple Different Items to Cart" classname="cart\add-to-cart.spec.ts" time="2.32">
+</testcase>
+<testcase name="Add to Cart Functionality › Add All Available Items to Cart" classname="cart\add-to-cart.spec.ts" time="2.679">
+</testcase>
+<testcase name="Add to Cart Functionality › Add Item from Product Details Page" classname="cart\add-to-cart.spec.ts" time="2.667">
+</testcase>
+<testcase name="Add to Cart Functionality › Verify Add to Cart Button State Changes" classname="cart\add-to-cart.spec.ts" time="2.35">
+</testcase>
+</testsuite>
+<testsuite name="cart\remove-from-cart.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="4" failures="0" skipped="0" time="10.859" errors="0">
+<testcase name="Remove from Cart Functionality › Remove Single Item from Inventory Page" classname="cart\remove-from-cart.spec.ts" time="2.322">
+</testcase>
+<testcase name="Remove from Cart Functionality › Remove Item from Cart Page" classname="cart\remove-from-cart.spec.ts" time="2.664">
+</testcase>
+<testcase name="Remove from Cart Functionality › Remove All Items from Cart" classname="cart\remove-from-cart.spec.ts" time="3.069">
+</testcase>
+<testcase name="Remove from Cart Functionality › Remove Item and Verify Cart Count" classname="cart\remove-from-cart.spec.ts" time="2.804">
+</testcase>
+</testsuite>
+<testsuite name="checkout\checkout-process.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="8" failures="0" skipped="0" time="21.426" errors="0">
+<testcase name="Checkout Process › Complete Checkout with Valid Information" classname="checkout\checkout-process.spec.ts" time="2.678">
+</testcase>
+<testcase name="Checkout Process › Checkout Step 1 - Missing First Name" classname="checkout\checkout-process.spec.ts" time="2.619">
+</testcase>
+<testcase name="Checkout Process › Checkout Step 1 - Missing Last Name" classname="checkout\checkout-process.spec.ts" time="2.472">
+</testcase>
+<testcase name="Checkout Process › Checkout Step 1 - Missing Zip Code" classname="checkout\checkout-process.spec.ts" time="2.828">
+</testcase>
+<testcase name="Checkout Process › Checkout Step 1 - All Fields Empty" classname="checkout\checkout-process.spec.ts" time="2.444">
+</testcase>
+<testcase name="Checkout Process › Cancel Checkout from Step 1" classname="checkout\checkout-process.spec.ts" time="2.641">
+</testcase>
+<testcase name="Checkout Process › Cancel Checkout from Step 2" classname="checkout\checkout-process.spec.ts" time="2.967">
+</testcase>
+<testcase name="Checkout Process › Verify Order Summary on Step 2" classname="checkout\checkout-process.spec.ts" time="2.777">
+</testcase>
+</testsuite>
+<testsuite name="error-handling\edge-cases.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="7" failures="0" skipped="0" time="23.585" errors="0">
+<testcase name="Error Handling and Edge Cases › Login with Error User Account" classname="error-handling\edge-cases.spec.ts" time="2.586">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Login with Performance Glitch User" classname="error-handling\edge-cases.spec.ts" time="7.689">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Login with Problem User Account" classname="error-handling\edge-cases.spec.ts" time="2.568">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Login with Visual User Account" classname="error-handling\edge-cases.spec.ts" time="2.568">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Empty Cart Checkout Prevention" classname="error-handling\edge-cases.spec.ts" time="2.627">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Checkout with Extreme Values" classname="error-handling\edge-cases.spec.ts" time="2.729">
+</testcase>
+<testcase name="Error Handling and Edge Cases › Session Timeout Handling" classname="error-handling\edge-cases.spec.ts" time="2.818">
+</testcase>
+</testsuite>
+<testsuite name="example.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="2" failures="0" skipped="0" time="2.918" errors="0">
+<testcase name="has title" classname="example.spec.ts" time="1.241">
+</testcase>
+<testcase name="get started link" classname="example.spec.ts" time="1.677">
+</testcase>
+</testsuite>
+<testsuite name="login\advanced-login-tests.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="4" failures="0" skipped="0" time="20.035" errors="0">
+<testcase name="Login Functionality › Login with Different User Types" classname="login\advanced-login-tests.spec.ts" time="11.92">
+</testcase>
+<testcase name="Login Functionality › Case Sensitivity of Login Credentials" classname="login\advanced-login-tests.spec.ts" time="2.965">
+</testcase>
+<testcase name="Login Functionality › SQL Injection Attempt in Login" classname="login\advanced-login-tests.spec.ts" time="2.549">
+</testcase>
+<testcase name="Login Functionality › Login with Whitespace in Credentials" classname="login\advanced-login-tests.spec.ts" time="2.601">
+</testcase>
+</testsuite>
+<testsuite name="login\empty-and-missing-fields.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="4" failures="0" skipped="0" time="8.354" errors="0">
+<testcase name="Login Functionality › Login with Locked Out User" classname="login\empty-and-missing-fields.spec.ts" time="2.107">
+</testcase>
+<testcase name="Login Functionality › Login with Empty Credentials" classname="login\empty-and-missing-fields.spec.ts" time="2.048">
+</testcase>
+<testcase name="Login Functionality › Login with Only Username" classname="login\empty-and-missing-fields.spec.ts" time="2.045">
+</testcase>
+<testcase name="Login Functionality › Login with Only Password" classname="login\empty-and-missing-fields.spec.ts" time="2.154">
+</testcase>
+</testsuite>
+<testsuite name="login\invalid-password.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.198" errors="0">
+<testcase name="Login Functionality › Invalid Login with Wrong Password" classname="login\invalid-password.spec.ts" time="2.198">
+</testcase>
+</testsuite>
+<testsuite name="login\invalid-username.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.573" errors="0">
+<testcase name="Login Functionality › Invalid Login with Non-existent Username" classname="login\invalid-username.spec.ts" time="2.573">
+</testcase>
+</testsuite>
+<testsuite name="login\valid-login.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.787" errors="0">
+<testcase name="Login Functionality › Valid Login with Standard User" classname="login\valid-login.spec.ts" time="2.787">
+</testcase>
+</testsuite>
+<testsuite name="navigation\navigation.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="7" failures="0" skipped="0" time="15.684" errors="0">
+<testcase name="Navigation Testing › Direct URL Navigation to Inventory" classname="navigation\navigation.spec.ts" time="2.179">
+</testcase>
+<testcase name="Navigation Testing › Direct URL Navigation to Cart" classname="navigation\navigation.spec.ts" time="2.154">
+</testcase>
+<testcase name="Navigation Testing › Direct URL Navigation to Checkout" classname="navigation\navigation.spec.ts" time="1.976">
+</testcase>
+<testcase name="Navigation Testing › Back Button Navigation" classname="navigation\navigation.spec.ts" time="2.305">
+</testcase>
+<testcase name="Navigation Testing › Continue Shopping from Cart" classname="navigation\navigation.spec.ts" time="2.345">
+</testcase>
+<testcase name="Navigation Testing › Back to Products from Product Details" classname="navigation\navigation.spec.ts" time="2.414">
+</testcase>
+<testcase name="Navigation Testing › Swag Labs Logo Navigation" classname="navigation\navigation.spec.ts" time="2.311">
+</testcase>
+</testsuite>
+<testsuite name="performance\performance.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="6" failures="0" skipped="0" time="14.857" errors="0">
+<testcase name="Performance Testing › Inventory Page Load Performance" classname="performance\performance.spec.ts" time="2.19">
+<system-out>
+<![CDATA[Inventory page load time: 1701ms
+]]>
+</system-out>
+</testcase>
+<testcase name="Performance Testing › Add to Cart Response Time" classname="performance\performance.spec.ts" time="2.394">
+<system-out>
+<![CDATA[Add to cart response time: 92ms
+]]>
+</system-out>
+</testcase>
+<testcase name="Performance Testing › Cart Page Load Performance" classname="performance\performance.spec.ts" time="2.632">
+<system-out>
+<![CDATA[Cart page load time with 6 items: 80ms
+]]>
+</system-out>
+</testcase>
+<testcase name="Performance Testing › Checkout Flow Performance" classname="performance\performance.spec.ts" time="2.543">
+<system-out>
+<![CDATA[Total checkout flow time: 287ms
+]]>
+</system-out>
+</testcase>
+<testcase name="Performance Testing › Product Sorting Performance" classname="performance\performance.spec.ts" time="2.283">
+<system-out>
+<![CDATA[Sort A-Z time: 114ms
+Sort Price Low-High time: 28ms
+Sort Price High-Low time: 25ms
+]]>
+</system-out>
+</testcase>
+<testcase name="Performance Testing › Large Cart Performance" classname="performance\performance.spec.ts" time="2.815">
+<system-out>
+<![CDATA[Large cart (10 items) load time: 75ms
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="pom-examples.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="9" failures="3" skipped="0" time="35.895" errors="0">
+<testcase name="Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 1: Add Items and Verify Cart" classname="pom-examples.spec.ts" time="7.904">
+<failure message="pom-examples.spec.ts:12:7 POM Example 1: Add Items and Verify Cart" type="FAILURE">
+<![CDATA[  [chromium] › pom-examples.spec.ts:12:7 › Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 1: Add Items and Verify Cart 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.cart_container')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('.cart_container')
+
+
+       at ..\pages\BasePage.ts:120
+
+      118 |    */
+      119 |   async verifyElementVisible(locator: Locator): Promise<void> {
+    > 120 |     await expect(locator).toBeVisible();
+          |                           ^
+      121 |   }
+      122 |
+      123 |   /**
+        at CartPage.verifyElementVisible (D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\pages\BasePage.ts:120:27)
+        at CartPage.verifyCartPageLoaded (D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\pages\CartPage.ts:41:16)
+        at D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\tests\pom-examples.spec.ts:29:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\pom-examples-Sauce-Demo----5b668-1-Add-Items-and-Verify-Cart-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\pom-examples-Sauce-Demo----5b668-1-Add-Items-and-Verify-Cart-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\pom-examples-Sauce-Demo----5b668-1-Add-Items-and-Verify-Cart-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----5b668-1-Add-Items-and-Verify-Cart-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----5b668-1-Add-Items-and-Verify-Cart-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----5b668-1-Add-Items-and-Verify-Cart-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 2: Sort Products" classname="pom-examples.spec.ts" time="2.683">
+</testcase>
+<testcase name="Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 3: Complete Checkout Flow" classname="pom-examples.spec.ts" time="8.232">
+<failure message="pom-examples.spec.ts:53:7 POM Example 3: Complete Checkout Flow" type="FAILURE">
+<![CDATA[  [chromium] › pom-examples.spec.ts:53:7 › Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 3: Complete Checkout Flow 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.cart_container')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('.cart_container')
+
+
+       at ..\pages\BasePage.ts:120
+
+      118 |    */
+      119 |   async verifyElementVisible(locator: Locator): Promise<void> {
+    > 120 |     await expect(locator).toBeVisible();
+          |                           ^
+      121 |   }
+      122 |
+      123 |   /**
+        at CartPage.verifyElementVisible (D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\pages\BasePage.ts:120:27)
+        at CartPage.verifyCartPageLoaded (D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\pages\CartPage.ts:41:16)
+        at D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\tests\pom-examples.spec.ts:67:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\pom-examples-Sauce-Demo----c2b90-le-3-Complete-Checkout-Flow-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\pom-examples-Sauce-Demo----c2b90-le-3-Complete-Checkout-Flow-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\pom-examples-Sauce-Demo----c2b90-le-3-Complete-Checkout-Flow-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----c2b90-le-3-Complete-Checkout-Flow-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----c2b90-le-3-Complete-Checkout-Flow-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----c2b90-le-3-Complete-Checkout-Flow-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 4: Remove Items from Cart" classname="pom-examples.spec.ts" time="2.31">
+<failure message="pom-examples.spec.ts:81:7 POM Example 4: Remove Items from Cart" type="FAILURE">
+<![CDATA[  [chromium] › pom-examples.spec.ts:81:7 › Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 4: Remove Items from Cart 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 2
+    Received: 5
+
+       99 |     // Assert
+      100 |     const itemCount = await cartPage.getCartItemCount();
+    > 101 |     expect(itemCount).toBe(2);
+          |                       ^
+      102 |
+      103 |     await cartPage.verifyCartItemNotPresent("Sauce Labs Backpack");
+      104 |     await cartPage.verifyCartItemPresent("Sauce Labs Bike Light");
+        at D:\USER\Desktop\Play WrightStudy\saucedemo-playwright-agents\tests\pom-examples.spec.ts:101:23
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\pom-examples-Sauce-Demo----89e67-le-4-Remove-Items-from-Cart-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\pom-examples-Sauce-Demo----89e67-le-4-Remove-Items-from-Cart-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\pom-examples-Sauce-Demo----89e67-le-4-Remove-Items-from-Cart-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----89e67-le-4-Remove-Items-from-Cart-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----89e67-le-4-Remove-Items-from-Cart-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\pom-examples-Sauce-Demo----89e67-le-4-Remove-Items-from-Cart-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 5: Checkout with Error Handling" classname="pom-examples.spec.ts" time="2.155">
+</testcase>
+<testcase name="Sauce Demo - Complete Purchase Flow (Using POM) › POM Example 6: Menu Navigation" classname="pom-examples.spec.ts" time="3.71">
+</testcase>
+<testcase name="Sauce Demo - Error Scenarios (Using POM) › POM Example 7: Login with Invalid Credentials" classname="pom-examples.spec.ts" time="2.612">
+</testcase>
+<testcase name="Sauce Demo - Error Scenarios (Using POM) › POM Example 8: Locked Out User" classname="pom-examples.spec.ts" time="2.724">
+</testcase>
+<testcase name="Sauce Demo - Error Scenarios (Using POM) › POM Example 9: Empty Cart Prevents Checkout" classname="pom-examples.spec.ts" time="3.565">
+</testcase>
+</testsuite>
+<testsuite name="products\product-browsing.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="7" failures="0" skipped="0" time="15.676" errors="0">
+<testcase name="Product Browsing and Filtering › View All Products on Inventory Page" classname="products\product-browsing.spec.ts" time="2.371">
+</testcase>
+<testcase name="Product Browsing and Filtering › Sort Products by Name A to Z" classname="products\product-browsing.spec.ts" time="2.263">
+</testcase>
+<testcase name="Product Browsing and Filtering › Sort Products by Name Z to A" classname="products\product-browsing.spec.ts" time="2.226">
+</testcase>
+<testcase name="Product Browsing and Filtering › Sort Products by Price Low to High" classname="products\product-browsing.spec.ts" time="2.186">
+</testcase>
+<testcase name="Product Browsing and Filtering › Sort Products by Price High to Low" classname="products\product-browsing.spec.ts" time="2.266">
+</testcase>
+<testcase name="Product Browsing and Filtering › View Product Details" classname="products\product-browsing.spec.ts" time="2.182">
+</testcase>
+<testcase name="Product Browsing and Filtering › Navigate Back from Product Details" classname="products\product-browsing.spec.ts" time="2.182">
+</testcase>
+</testsuite>
+<testsuite name="security\security.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="8" failures="0" skipped="0" time="19.791" errors="0">
+<testcase name="Data Validation and Security › XSS Prevention in Product Data" classname="security\security.spec.ts" time="2.673">
+</testcase>
+<testcase name="Data Validation and Security › Input Validation in Checkout Form" classname="security\security.spec.ts" time="2.412">
+</testcase>
+<testcase name="Data Validation and Security › Price Integrity Check" classname="security\security.spec.ts" time="2.431">
+</testcase>
+<testcase name="Data Validation and Security › Session Security - Isolated Sessions" classname="security\security.spec.ts" time="2.913">
+</testcase>
+<testcase name="Data Validation and Security › HTTPS/Secure Connection Verification" classname="security\security.spec.ts" time="2.5">
+</testcase>
+<testcase name="Data Validation and Security › Password Security in Login Form" classname="security\security.spec.ts" time="2.07">
+</testcase>
+<testcase name="Data Validation and Security › Checkout with Special Characters" classname="security\security.spec.ts" time="2.475">
+</testcase>
+<testcase name="Data Validation and Security › Zip Code Validation" classname="security\security.spec.ts" time="2.317">
+</testcase>
+</testsuite>
+<testsuite name="seed.spec.ts" timestamp="2025-12-22T18:11:18.934Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.975" errors="0">
+<testcase name="seed" classname="seed.spec.ts" time="1.975">
+</testcase>
+</testsuite>
+</testsuites>

@@ -22,33 +22,50 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: "html",
+  reporter: [["html"], ["list"], ["junit", { outputFile: "results.xml" }]],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    /* Base URL to use in actions like `await page.goto('')`. */
-    // baseURL: 'http://localhost:3000',
-
-    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
+    baseURL: "https://www.saucedemo.com",
     trace: "on-first-retry",
+    screenshot: "only-on-failure",
+    video: "retain-on-failure",
   },
 
   /* Configure projects for major browsers */
   projects: [
+    // Setup project that runs authentication setup
+    {
+      name: "setup",
+      testMatch: /.*\.setup\.ts/,
+    },
+    // Login tests project - NO authentication required (includes tests that need special login flows)
+    {
+      name: "login",
+      testMatch: /(login|error-handling|account)\/.*\.spec\.ts/,
+      use: {
+        ...devices["Desktop Chrome"],
+      },
+    },
+    // All other authenticated tests
     {
       name: "chromium",
-      use: { ...devices["Desktop Chrome"] },
+      testMatch: /(?!(login|error-handling|account)\/).*\.spec\.ts/,
+      use: {
+        ...devices["Desktop Chrome"],
+        // Use authenticated state for standard_user by default
+        storageState: "playwright/.auth/standard_user.json",
+      },
+      dependencies: ["setup"],
     },
-    /**
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
-    },
-
-    {
-      name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
-    },
- */
+    // Additional browsers can be added here:
+    // {
+    //   name: 'firefox',
+    //   use: { ...devices['Desktop Firefox'] },
+    // },
+    // {
+    //   name: 'webkit',
+    //   use: { ...devices['Desktop Safari'] },
+    // },
     /* Test against mobile viewports. */
     // {
     //   name: 'Mobile Chrome',

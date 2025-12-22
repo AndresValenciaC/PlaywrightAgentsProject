@@ -4,16 +4,8 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Product Browsing and Filtering", () => {
-  test.beforeEach(async ({ page }) => {
-    // Login before each test
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
-    await expect(page).toHaveURL(/inventory\.html/);
-  });
-
   test("View All Products on Inventory Page", async ({ page }) => {
+    await page.goto("/inventory.html");
     // Verify inventory page loads successfully
     const productsHeader = page.locator("text=Products");
     await expect(productsHeader).toBeVisible();
@@ -53,6 +45,8 @@ test.describe("Product Browsing and Filtering", () => {
   });
 
   test("Sort Products by Name A to Z", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Verify sort dropdown is visible with 'Name (A to Z)' as default
     const sortDropdown = page.locator("select");
     const selectedOption = await sortDropdown.inputValue();
@@ -70,6 +64,8 @@ test.describe("Product Browsing and Filtering", () => {
   });
 
   test("Sort Products by Name Z to A", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Click on sort dropdown and select Z to A
     const sortDropdown = page.locator("select");
     await sortDropdown.selectOption("za");
@@ -90,6 +86,8 @@ test.describe("Product Browsing and Filtering", () => {
   });
 
   test("Sort Products by Price Low to High", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Click on sort dropdown and select Price low to high
     const sortDropdown = page.locator("select");
     await sortDropdown.selectOption("lohi");
@@ -105,6 +103,8 @@ test.describe("Product Browsing and Filtering", () => {
   });
 
   test("Sort Products by Price High to Low", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Click on sort dropdown and select Price high to low
     const sortDropdown = page.locator("select");
     await sortDropdown.selectOption("hilo");
@@ -120,6 +120,8 @@ test.describe("Product Browsing and Filtering", () => {
   });
 
   test("View Product Details", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Click on a product image to view details
     const productLink = page.locator('[data-test="item-4-img-link"]');
     await productLink.click();
@@ -164,6 +166,8 @@ test.describe("Product Browsing and Filtering", () => {
   });
 
   test("Navigate Back from Product Details", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Click on product to view details
     const productLink = page.locator('[data-test="item-4-img-link"]');
     await productLink.click();

@@ -4,21 +4,12 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Performance Testing", () => {
-  test.beforeEach(async ({ page }) => {
-    // Login before each test
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
-    await expect(page).toHaveURL(/inventory\.html/);
-  });
-
   test("Inventory Page Load Performance", async ({ page }) => {
-    // Measure inventory page load time
+    // Already logged in via storageState, measure inventory page load time
     const startTime = Date.now();
 
     // Navigate to inventory
-    await page.goto("https://www.saucedemo.com/inventory.html");
+    await page.goto("/inventory.html");
 
     // Wait for all products to be displayed
     const productItems = page.locator(
@@ -41,6 +32,8 @@ test.describe("Performance Testing", () => {
   });
 
   test("Add to Cart Response Time", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Measure add to cart response time
     const startTime = Date.now();
 
@@ -67,6 +60,8 @@ test.describe("Performance Testing", () => {
   });
 
   test("Cart Page Load Performance", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add all 6 items to cart
     const items = [
       "sauce-labs-backpack",
@@ -110,6 +105,8 @@ test.describe("Performance Testing", () => {
   });
 
   test("Checkout Flow Performance", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add items
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     await page
@@ -151,6 +148,8 @@ test.describe("Performance Testing", () => {
   });
 
   test("Product Sorting Performance", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     const sortDropdown = page.locator("select");
 
     // Measure sort by Name A-Z
@@ -191,6 +190,9 @@ test.describe("Performance Testing", () => {
   });
 
   test("Large Cart Performance", async ({ page }) => {
+    // Navigate to inventory
+    await page.goto("/inventory.html");
+
     // Add all available items
     const items = [
       "sauce-labs-backpack",

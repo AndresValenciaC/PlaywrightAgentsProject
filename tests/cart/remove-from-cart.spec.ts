@@ -4,16 +4,8 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Remove from Cart Functionality", () => {
-  test.beforeEach(async ({ page }) => {
-    // Login before each test
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
-    await expect(page).toHaveURL(/inventory\.html/);
-  });
-
   test("Remove Single Item from Inventory Page", async ({ page }) => {
+    await page.goto("/inventory.html");
     // Add 'Sauce Labs Backpack' to cart
     const addBtn = page.locator(
       '[data-test="add-to-cart-sauce-labs-backpack"]'
@@ -40,6 +32,8 @@ test.describe("Remove from Cart Functionality", () => {
   });
 
   test("Remove Item from Cart Page", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add multiple items to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     await page
@@ -81,6 +75,8 @@ test.describe("Remove from Cart Functionality", () => {
   });
 
   test("Remove All Items from Cart", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add all 6 products one by one
     const items = [
       "sauce-labs-backpack",
@@ -123,6 +119,8 @@ test.describe("Remove from Cart Functionality", () => {
   });
 
   test("Remove Item and Verify Cart Count", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add 3 items to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     await page

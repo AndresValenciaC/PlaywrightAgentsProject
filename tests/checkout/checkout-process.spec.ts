@@ -4,16 +4,8 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Checkout Process", () => {
-  test.beforeEach(async ({ page }) => {
-    // Login before each test
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
-    await expect(page).toHaveURL(/inventory\.html/);
-  });
-
   test("Complete Checkout with Valid Information", async ({ page }) => {
+    await page.goto("/inventory.html");
     // Add 1-2 items to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     await page
@@ -78,6 +70,8 @@ test.describe("Checkout Process", () => {
   });
 
   test("Checkout Step 1 - Missing First Name", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add item and proceed to checkout
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     const cartLink = page.locator('[data-test="shopping-cart-link"]');
@@ -105,6 +99,8 @@ test.describe("Checkout Process", () => {
   });
 
   test("Checkout Step 1 - Missing Last Name", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add item and proceed to checkout
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     const cartLink = page.locator('[data-test="shopping-cart-link"]');
@@ -132,6 +128,8 @@ test.describe("Checkout Process", () => {
   });
 
   test("Checkout Step 1 - Missing Zip Code", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add item and proceed to checkout
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     const cartLink = page.locator('[data-test="shopping-cart-link"]');
@@ -159,6 +157,8 @@ test.describe("Checkout Process", () => {
   });
 
   test("Checkout Step 1 - All Fields Empty", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add item and proceed to checkout
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     const cartLink = page.locator('[data-test="shopping-cart-link"]');
@@ -179,6 +179,8 @@ test.describe("Checkout Process", () => {
   });
 
   test("Cancel Checkout from Step 1", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add items to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
 
@@ -205,6 +207,8 @@ test.describe("Checkout Process", () => {
   });
 
   test("Cancel Checkout from Step 2", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add items and proceed through step 1
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     const cartLink = page.locator('[data-test="shopping-cart-link"]');
@@ -241,6 +245,8 @@ test.describe("Checkout Process", () => {
   });
 
   test("Verify Order Summary on Step 2", async ({ page }) => {
+    await page.goto("/inventory.html");
+
     // Add specific items: Backpack and Bike Light
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
     await page

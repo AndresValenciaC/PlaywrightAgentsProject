@@ -4,7 +4,10 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Navigation Testing", () => {
-  test("Direct URL Navigation to Inventory", async ({ page }) => {
+  test("Direct URL Navigation to Inventory", async ({ page, context }) => {
+    // Clear authentication to test redirect behavior
+    await context.clearCookies();
+
     // Navigate directly to inventory without logging in
     await page.goto("https://www.saucedemo.com/inventory.html");
 
@@ -16,7 +19,10 @@ test.describe("Navigation Testing", () => {
     await expect(loginButton).toBeVisible();
   });
 
-  test("Direct URL Navigation to Cart", async ({ page }) => {
+  test("Direct URL Navigation to Cart", async ({ page, context }) => {
+    // Clear authentication to test redirect behavior
+    await context.clearCookies();
+
     // Navigate directly to cart without logging in
     await page.goto("https://www.saucedemo.com/cart.html");
 
@@ -28,7 +34,10 @@ test.describe("Navigation Testing", () => {
     await expect(loginButton).toBeVisible();
   });
 
-  test("Direct URL Navigation to Checkout", async ({ page }) => {
+  test("Direct URL Navigation to Checkout", async ({ page, context }) => {
+    // Clear authentication to test redirect behavior
+    await context.clearCookies();
+
     // Navigate directly to checkout without logging in
     await page.goto("https://www.saucedemo.com/checkout-step-one.html");
 
@@ -41,11 +50,8 @@ test.describe("Navigation Testing", () => {
   });
 
   test("Back Button Navigation", async ({ page }) => {
-    // Login
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
+    // Already logged in via storageState, navigate to inventory
+    await page.goto("/inventory.html");
 
     // Add item to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
@@ -74,11 +80,7 @@ test.describe("Navigation Testing", () => {
   });
 
   test("Continue Shopping from Cart", async ({ page }) => {
-    // Login
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
+    await page.goto("/inventory.html");
 
     // Add items to cart
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
@@ -108,11 +110,7 @@ test.describe("Navigation Testing", () => {
   });
 
   test("Back to Products from Product Details", async ({ page }) => {
-    // Login
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
+    await page.goto("/inventory.html");
 
     // Click on product details
     let productLink = page.locator('[data-test="item-4-img-link"]');
@@ -138,11 +136,7 @@ test.describe("Navigation Testing", () => {
   });
 
   test("Swag Labs Logo Navigation", async ({ page }) => {
-    // Login
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
+    await page.goto("/inventory.html");
 
     // Add item
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();

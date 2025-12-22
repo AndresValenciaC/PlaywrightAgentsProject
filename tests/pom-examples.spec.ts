@@ -7,24 +7,16 @@ import { test, expect } from "@playwright/test";
 import { LoginPage, InventoryPage, CartPage, CheckoutPage } from "../pages";
 
 test.describe("Sauce Demo - Complete Purchase Flow (Using POM)", () => {
-  // Setup: Login before each test
-  test.beforeEach(async ({ page }) => {
-    const loginPage = new LoginPage(page);
-    await loginPage.navigateToLoginPage();
-    await loginPage.verifyLoginPageLoaded();
-    await loginPage.loginAsStandardUser();
-
-    // Verify login successful
-    const inventoryPage = new InventoryPage(page);
-    await inventoryPage.verifyInventoryPageLoaded();
-  });
+  // Already logged in via storageState - inheritance from setup project
 
   test("POM Example 1: Add Items and Verify Cart", async ({ page }) => {
-    // Arrange
+    // Navigate to inventory page (already authenticated)
     const inventoryPage = new InventoryPage(page);
     const cartPage = new CartPage(page);
 
-    // Act
+    await page.goto("/inventory.html");
+
+    // Add items to cart
     await inventoryPage.addBackpackToCart();
     await inventoryPage.addBikeLightToCart();
 
@@ -45,8 +37,9 @@ test.describe("Sauce Demo - Complete Purchase Flow (Using POM)", () => {
   });
 
   test("POM Example 2: Sort Products", async ({ page }) => {
-    // Arrange
+    // Navigate to inventory (already authenticated via storageState)
     const inventoryPage = new InventoryPage(page);
+    await page.goto("/inventory.html");
 
     // Act
     await inventoryPage.sortProductsAtoZ();
@@ -58,8 +51,10 @@ test.describe("Sauce Demo - Complete Purchase Flow (Using POM)", () => {
   });
 
   test("POM Example 3: Complete Checkout Flow", async ({ page }) => {
-    // Arrange
+    // Navigate to inventory (already authenticated via storageState)
     const inventoryPage = new InventoryPage(page);
+    await page.goto("/inventory.html");
+
     const cartPage = new CartPage(page);
     const checkoutPage = new CheckoutPage(page);
 
@@ -84,8 +79,10 @@ test.describe("Sauce Demo - Complete Purchase Flow (Using POM)", () => {
   });
 
   test("POM Example 4: Remove Items from Cart", async ({ page }) => {
-    // Arrange
+    // Navigate to inventory (already authenticated via storageState)
     const inventoryPage = new InventoryPage(page);
+    await page.goto("/inventory.html");
+
     const cartPage = new CartPage(page);
 
     // Add multiple items
@@ -109,8 +106,10 @@ test.describe("Sauce Demo - Complete Purchase Flow (Using POM)", () => {
   });
 
   test("POM Example 5: Checkout with Error Handling", async ({ page }) => {
-    // Arrange
+    // Navigate to inventory (already authenticated via storageState)
     const inventoryPage = new InventoryPage(page);
+    await page.goto("/inventory.html");
+
     const cartPage = new CartPage(page);
     const checkoutPage = new CheckoutPage(page);
 
@@ -131,6 +130,7 @@ test.describe("Sauce Demo - Complete Purchase Flow (Using POM)", () => {
   test("POM Example 6: Menu Navigation", async ({ page }) => {
     // Arrange
     const inventoryPage = new InventoryPage(page);
+    await page.goto("/inventory.html");
 
     // Act - Open menu
     await inventoryPage.openMenu();

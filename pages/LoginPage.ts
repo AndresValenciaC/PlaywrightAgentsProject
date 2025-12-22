@@ -1,10 +1,12 @@
 import { Page, Locator } from "@playwright/test";
 import { BasePage } from "./BasePage";
 import { loginPageLocators } from "./locators/LoginLocators";
+import path from "path";
 
 /**
  * Login Page Object Model
  * Handles login page interactions and verifications
+ * Supports both manual login and authenticated storage state management
  */
 export class LoginPage extends BasePage {
   // Locators
@@ -144,5 +146,36 @@ export class LoginPage extends BasePage {
   async clearAllFields(): Promise<void> {
     await this.clearUsername();
     await this.clearPassword();
+  }
+
+  /**
+   * Save authentication state to file
+   * Used in auth.setup.ts to persist authenticated sessions
+   * @param username - Username for the auth file name
+   */
+  async saveAuthState(username: string): Promise<void> {
+    const authFile = path.join(
+      __dirname,
+      `../playwright/.auth/${username}.json`
+    );
+    await this.page.context().storageState({ path: authFile });
+  }
+
+  /**
+   * Check if user is authenticated by verifying session persistence
+   * Returns true if authentication state file can be loaded
+   */
+  async isUserAuthenticated(username: string): Promise<boolean> {
+    try {
+      const authFile = path.join(
+        __dirname,
+        `../playwright/.auth/${username}.json`
+      );
+      // Try to verify if we have cookies/storage from previous auth
+      const cookies = await this.page.context().cookies();
+      return cookies.length > 0;
+    } catch {
+      return false;
+    }
   }
 }

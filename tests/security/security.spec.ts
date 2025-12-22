@@ -5,11 +5,8 @@ import { test, expect } from "@playwright/test";
 
 test.describe("Data Validation and Security", () => {
   test("XSS Prevention in Product Data", async ({ page }) => {
-    // Login
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
+    // Already logged in via storageState, navigate to inventory
+    await page.goto("/inventory.html");
 
     // Examine product names and descriptions for XSS vulnerabilities
     const productNames = page.locator('[data-test*="name"]');
@@ -35,11 +32,8 @@ test.describe("Data Validation and Security", () => {
   });
 
   test("Input Validation in Checkout Form", async ({ page }) => {
-    // Login and add items
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
+    // Already logged in via storageState, navigate to inventory
+    await page.goto("/inventory.html");
 
     await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
 
@@ -73,11 +67,8 @@ test.describe("Data Validation and Security", () => {
   });
 
   test("Price Integrity Check", async ({ page }) => {
-    // Login
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user");
-    await page.locator('[data-test="password"]').fill("secret_sauce");
-    await page.locator('[data-test="login-button"]').click();
+    // Already logged in via storageState, navigate to inventory
+    await page.goto("/inventory.html");
 
     // Get price from inventory page
     const backpackPrice = await page
