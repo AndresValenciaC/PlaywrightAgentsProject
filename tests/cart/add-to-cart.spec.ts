@@ -98,7 +98,7 @@ test.describe("Add to Cart Functionality", () => {
     await cartLink.click();
 
     // Verify all 6 items are in cart
-    const cartItems = page.locator('[data-test^="item-"]');
+    const cartItems = page.locator('[class*="cart_item"]');
     const cartItemCount = await cartItems.count();
     expect(cartItemCount).toBeGreaterThanOrEqual(5);
   });
